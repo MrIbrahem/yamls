@@ -1,6 +1,0 @@
-
-# - name: ment
-  # command: "$HOME/local/bin/python3 $HOME/c9/pwb.py ment/m.py -newpages2:100"
-  # schedule: "*/25 * * * *"
-  # image: python3.9
-  # emails: none
